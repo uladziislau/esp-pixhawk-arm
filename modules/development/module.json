@@ -4,6 +4,10 @@
   "remote": "uladziislau/esp-pixhawk-arm",
   "class": "research",
   "lifecycle": "frozen",
+  "ui": {
+    "hasGui": false,
+    "surface": "none"
+  },
   "stateSource": {
     "type": "backlog",
     "path": "data/modules/development/tasks.development.json"
